@@ -1,0 +1,58 @@
+# Yula Lab durum deposu (WEB-007). Yalnız herkese açık adresler; sır yok.
+# Upptime (MIT): https://github.com/upptime/upptime
+owner: kocakkmustafa
+repo: yulalab-status
+
+# Kesinti issue'su depo sahibine atanır; GitHub bildirimi sahibe gider.
+assignees:
+  - kocakkmustafa
+
+# 15 dakikada bir yoklama; tek istek, 30 sn zaman aşımı (yük sayılmaz, karar K-I1).
+workflowSchedule:
+  uptime: "*/15 * * * *"
+
+# 15 dakikadan kısa süren kesinti issue'su silinmesin; alarm kaydı kalsın.
+skipDeleteIssues: true
+
+sites:
+  - name: Ana Sayfa (TR)
+    url: https://yulalab.com/
+  - name: Ana Sayfa (EN)
+    url: https://yulalab.com/en
+  - name: Ana Sayfa (TR, /tr)
+    url: https://yulalab.com/tr
+  - name: LifeOS Gizlilik
+    url: https://yulalab.com/en/privacy/lifeos
+  - name: LifeOS Hesap Silme
+    url: https://yulalab.com/en/delete-account/lifeos
+  - name: LifeOS Sayfası
+    url: https://yulalab.com/projects/lifeos
+  - name: Şartlar (EN)
+    url: https://yulalab.com/en/terms
+  - name: Şartlar (TR)
+    url: https://yulalab.com/terms
+  - name: Braavolabs Gizlilik
+    url: https://yulalab.com/en/privacy/braavolabs
+  - name: Ostinato Gizlilik
+    url: https://yulalab.com/en/privacy/motion
+  - name: Ostinato Hesap Silme
+    url: https://yulalab.com/en/delete-account/motion
+  - name: Destek
+    url: https://yulalab.com/support
+  - name: Portföy Kaydı
+    url: https://yulalab.com/portfolio-registry.json
+  - name: Links
+    url: https://links.yulalab.com/
+
+status-website:
+  baseUrl: /yulalab-status
+  name: Yula Lab Durum
+  introTitle: "**Yula Lab** hizmet durumu"
+  introMessage: Yula Lab sitesinin ve mağaza kayıtlarındaki zorunlu sayfaların durumu, her 15 dakikada bir denetlenir.
+  navbar:
+    - title: Durum
+      href: /
+    - title: GitHub
+      href: https://github.com/$OWNER/$REPO
+    - title: Yula Lab
+      href: https://yulalab.com
