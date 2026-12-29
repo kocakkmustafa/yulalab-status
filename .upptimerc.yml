@@ -43,6 +43,8 @@ sites:
     url: https://yulalab.com/portfolio-registry.json
   - name: Links
     url: https://links.yulalab.com/
+  - name: Site Sağlığı
+    url: https://yulalab.com/api/health
 
 status-website:
   baseUrl: /yulalab-status
